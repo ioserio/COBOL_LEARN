@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "DBHub": {
+      "command": "npx",
+      "args": ["-y", "@dbhub/mcp"],
+      "env": {
+        "DBHUB_DSN": "sqlite:///d:/otros2/Read_Cobol/backend/db/cobol_learn.db"
+      }
+    }
+  }
+}

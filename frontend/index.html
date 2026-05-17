@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COBOL Learn – Aprende COBOL desde cero</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="landing-page">
+    <div class="landing-title">COBOL LEARN</div>
+    <p class="landing-sub">
+      Aprende el lenguaje que mueve el mundo financiero. 
+      Desde los fundamentos hasta subprogramas y SQL embebido.
+    </p>
+    <div class="landing-btns">
+      <a href="/register.html" class="btn-hero solid">🚀 Comenzar gratis</a>
+      <a href="/login.html" class="btn-hero outline">Iniciar sesión</a>
+    </div>
+    <div class="landing-features">
+      <div class="feature-item">
+        <div class="feature-icon">📚</div>
+        <h4>15 Lecciones</h4>
+        <p>Teoría rica con ejemplos reales de COBOL</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✏️</div>
+        <h4>45 Ejercicios</h4>
+        <p>Quizzes interactivos con retroalimentación</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🏆</div>
+        <h4>5 Niveles</h4>
+        <p>De Principiante a Experto</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📊</div>
+        <h4>Progreso</h4>
+        <p>Seguimiento de puntos y logros</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Redirect if already logged in
+    if (localStorage.getItem('cobol_token')) {
+      window.location.href = '/dashboard.html';
+    }
+  </script>
+</body>
+</html>

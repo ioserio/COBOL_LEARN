@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicios – COBOL Learn</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="/dashboard.html" class="nav-logo">COBOL LEARN</a>
+    <div class="nav-right">
+      <div class="nav-user">
+        <span>👤</span>
+        <span id="user-name">...</span>
+      </div>
+      <button class="btn-logout" id="btn-logout">Salir</button>
+    </div>
+  </nav>
+
+  <main class="exercise-page">
+    <div style="margin-bottom:16px">
+      <button class="btn-back" id="btn-back">← Volver a lección</button>
+    </div>
+
+    <!-- Panel de ejercicios -->
+    <div id="exercise-panel">
+      <div class="exercise-header">
+        <h2>Ejercicios de Práctica</h2>
+        <p class="exercise-counter" id="exercise-num">Pregunta 1 de 3</p>
+      </div>
+
+      <!-- Barra de progreso -->
+      <div class="progress-track-thin">
+        <div class="progress-fill-green" id="progress-bar"></div>
+      </div>
+
+      <!-- Contenedor principal -->
+      <div id="exercise-container">
+        <!-- Pregunta -->
+        <div class="question-card">
+          <h3 id="question-text">Cargando pregunta...</h3>
+          <div class="options-grid" id="options-container">
+            <!-- opciones generadas por exercise.js -->
+          </div>
+        </div>
+
+        <!-- Feedback -->
+        <div class="feedback-box" id="feedback-box">
+          <div class="feedback-header">
+            <span id="feedback-icon">✅</span>
+            <h4 id="feedback-title">¡Correcto!</h4>
+            <span class="badge-points" id="feedback-points">+10 pts</span>
+          </div>
+          <p id="feedback-explanation"></p>
+        </div>
+
+        <!-- Navegación -->
+        <div class="exercise-nav">
+          <button class="btn-nav next" id="btn-next" style="display:none">
+            Siguiente →
+          </button>
+          <button class="btn-nav finish" id="btn-finish" style="display:none">
+            Ver Resultados 🏁
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel de resultados -->
+    <div class="result-panel" id="result-panel">
+      <div class="result-card">
+        <h2>🎯 Resultados</h2>
+        <div class="score-circle" id="score-circle">
+          <div class="score-inner">
+            <span class="score-num" id="result-score">0/3</span>
+            <span class="score-pct" id="result-pct">0%</span>
+          </div>
+        </div>
+        <p id="result-msg" style="margin-bottom:28px"></p>
+        <div class="result-actions">
+          <button class="btn-nav next" id="btn-restart" style="display:inline-flex">
+            🔄 Intentar de nuevo
+          </button>
+          <button class="btn-nav finish" id="btn-dashboard" style="display:inline-flex">
+            🏠 Ir al Panel
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/exercise.js"></script>
+</body>
+</html>

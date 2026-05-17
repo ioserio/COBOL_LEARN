@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección – COBOL Learn</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="/dashboard.html" class="nav-logo">COBOL LEARN</a>
+    <div class="nav-right">
+      <div class="nav-user">
+        <span>👤</span>
+        <span id="user-name">...</span>
+      </div>
+      <button class="btn-logout" id="btn-logout">Salir</button>
+    </div>
+  </nav>
+
+  <main class="lesson-page">
+    <!-- Header de lección -->
+    <div style="margin-bottom:20px">
+      <button class="btn-back" id="btn-back">← Volver</button>
+    </div>
+
+    <div class="lesson-header">
+      <h1 id="lesson-title">Cargando...</h1>
+    </div>
+
+    <div class="lesson-meta">
+      <span class="badge badge-green" id="lesson-points">+20 pts</span>
+      <span class="badge badge-blue" id="completed-badge" style="display:none">✅ Completada</span>
+    </div>
+
+    <!-- Contenido de la lección (HTML del servidor) -->
+    <div class="lesson-content-body" id="lesson-content">
+      <div style="text-align:center;padding:60px;color:var(--text-dim)">
+        Cargando lección...
+      </div>
+    </div>
+
+    <!-- Acciones -->
+    <div class="lesson-actions-bar">
+      <button class="btn-action primary" id="btn-complete">
+        ✅ Marcar como Completada
+      </button>
+      <a href="#" class="btn-action purple" id="btn-exercises">
+        ✏️ Hacer Ejercicios
+      </a>
+      <a href="/dashboard.html" class="btn-action secondary">
+        🏠 Panel Principal
+      </a>
+    </div>
+  </main>
+
+  <!-- Toast de notificación -->
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/lesson.js"></script>
+</body>
+</html>

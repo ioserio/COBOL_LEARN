@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel – COBOL Learn</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="/dashboard.html" class="nav-logo">COBOL LEARN</a>
+    <div class="nav-right">
+      <div class="nav-user">
+        <span>👤</span>
+        <span id="user-name">...</span>
+      </div>
+      <button class="btn-logout" id="btn-logout">Salir</button>
+    </div>
+  </nav>
+
+  <main class="dashboard-main">
+    <!-- Hero con estadísticas -->
+    <div class="dashboard-hero">
+      <div class="hero-greeting">
+        <h1>Hola, <span id="user-name">...</span> 👋</h1>
+        <p>Continúa aprendiendo COBOL. ¡Cada lección cuenta!</p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-value" id="stat-points">0</span>
+          <span class="stat-label">Puntos</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-lessons">0/15</span>
+          <span class="stat-label">Lecciones</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-accuracy">0%</span>
+          <span class="stat-label">Precisión</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Barra de progreso de nivel -->
+    <div class="level-progress-bar-section">
+      <div class="level-badge-big" id="current-level-name">Principiante</div>
+      <div class="lp-info">
+        <p id="next-level-info">Cargando...</p>
+        <div class="progress-track">
+          <div class="progress-fill" id="level-bar" style="width:0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error global -->
+    <div class="error-box" id="error-global" style="display:none;margin-bottom:20px"></div>
+
+    <!-- Niveles -->
+    <h2 style="margin-bottom:20px;font-size:1.1rem;color:var(--text-dim)">Niveles de Aprendizaje</h2>
+    <div class="levels-grid" id="levels-container">
+      <!-- generado por dashboard.js -->
+      <div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--text-dim)">
+        Cargando niveles...
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
